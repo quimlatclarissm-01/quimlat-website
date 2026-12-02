@@ -103,21 +103,22 @@
             <div class="reservation" id="reservation">
                 <h3>Table Reservation Form</h3>
                 <p>Pick a date, time and number of guests. We will confirm your booking</p>
-                <form id="reservation-form" action="https://formspree.io/f/mgakglbl" method="POST"></form>
+                <form id="reservation-form" action="https://formspree.io/f/mgakglbl" method="POST">
+
                     <label for="name">Name</label>
                     <input id="name" name="name" type="text" required>
 
                     <label for="phone">Phone Number</label>
-                    <input id="phone" name="phone" type="tel" required>
+                    <input id="phone" name="phone" type="tel" placeholder="09123456789" required>
 
                     <label for="date">Date</label>
                     <input id="date" name="date" type="date" required>
 
                     <label for="time">Time</label>
-                    <input id="time" name="time" type="time" required>
+                    <input id="time" name="time" type="time" min="10:00" max="21:00" required>
 
                     <label for="guests">Number of Guests</label>
-                    <input id="guests" name="guests" type="number" required>
+                    <input id="guests" name="guests" type="number" min="1" max="10" value="2" required>
 
                     <button class="btn" type="submit">Reserve a Table</button>
                 </form>
