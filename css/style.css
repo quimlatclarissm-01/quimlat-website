@@ -278,8 +278,9 @@ form .btn {
 /* Footer Section */
 
 footer {
-  display: flex
-  gap: 30px;
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  gap: 30px 30px;
   justify-content: space-between;
   padding: 40px 5%;
   background: #3a3537;
