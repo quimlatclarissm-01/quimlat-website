@@ -218,5 +218,29 @@ nav a:hover {
   text-align: left;
 }
 
-/* ReservationSection */
+/* Reservation Section */
 
+form {
+  max-width: 450px;
+  margin: 20px auto 0;
+  text-align: left;
+}
+
+label {
+  display: block;
+  margin-bottom: 12px 0 4px;
+  font-weight: 600;
+}
+
+input, textarea {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #d9bfc2;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-family: inherit;
+}
+
+form .btn {
+  margin-top: 20px;
+}
