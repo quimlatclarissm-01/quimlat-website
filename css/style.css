@@ -287,6 +287,15 @@ footer {
   color: #ffffff;
 }
 
+footer h4 {
+  margin: 0 0 10px;
+  color: #ffffff;
+}
+
+footer p {
+  margin: 0 0 8px;
+}
+
 footer a {
-  color: white;
+  color: #ffffff;
 }
