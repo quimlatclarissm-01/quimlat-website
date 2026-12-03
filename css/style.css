@@ -244,3 +244,16 @@ input, textarea {
 form .btn {
   margin-top: 20px;
 }
+
+#form-message {
+  margin: 12px 0 0;
+  font-size: 0.95rem;
+}
+
+#form-message.success {
+  color: #d9808e;
+}
+
+#form-message.error {
+  color:#3a3537;
+}
