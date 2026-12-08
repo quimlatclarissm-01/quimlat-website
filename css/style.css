@@ -295,6 +295,27 @@ form .btn {
  border: 0;
 }
 
+/* Map and Contact side by side */
+.location-contact {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+  align-items: start;
+  padding: 50px 5%;
+  background: #f8dfe1;
+}
+
+.location-contact .location,
+.location-contact .contact {
+  padding: 0;
+}
+
+@media (max-width: 800px) {
+  .location-contact {
+    grid-template-columns: 1fr;
+  }
+}
+
 /* Footer Section */
 
 footer {
