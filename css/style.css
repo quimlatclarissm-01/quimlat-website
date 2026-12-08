@@ -147,8 +147,27 @@ nav a:hover {
 
 /* Key Features Section */
 .features {
-  padding: 20px;          
-  margin-bottom: 20px;     
+  padding: 0;
+  margin-bottom: 0;
+}
+
+.features > h2,
+.features > p {
+  padding-left: 5%;
+  padding-right: 5%;
+}
+
+.gallery {
+  background: #f8dfe1;
+  padding: 50px 5%;
+}
+
+.gallery h3 {
+  font-size: 1.8rem;
+}
+
+.gallery .photo {
+  background: #ffffff;
 }
 
 /* Photos */
@@ -156,8 +175,9 @@ nav a:hover {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
   gap: 16px;
+  max-width: 900px;
+  margin: 0 auto;
 }
-
 .photo {
   display: flex;
   justify-content: center;
