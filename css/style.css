@@ -279,23 +279,52 @@ form .btn {
 
 footer {
   display: grid;
-  grid-template-columns: repeat(3,1fr);
-  gap: 30px 30px;
-  justify-content: space-between;
-  padding: 40px 5%;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px 40px;
+  padding: 50px 8% 25px;
   background: #3a3537;
   color: #ffffff;
 }
 
 footer h4 {
-  margin: 0 0 10px;
-  color: #ffffff;
+  margin: 0 0 12px;
+  color: #f8dfe1;
+  text-align: left;
+  font-size: 1.1rem;
 }
 
 footer p {
   margin: 0 0 8px;
+  font-size: 0.95rem;
+  text-align: left;
 }
 
 footer a {
   color: #ffffff;
+}
+
+footer a:hover {
+  color: #f0b5bc;
+}
+
+/* Bottom bar: © 2026 Developed by Clariss Quimlat */
+footer div:last-child {
+  grid-column: 1 / -1;
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-top: 10px;
+  padding-top: 20px;
+  border-top: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+footer div:last-child h4,
+footer div:last-child p {
+  margin: 0;
+  font-size: 0.9rem;
+  text-align: center;
+  color: #ffffff;
+  font-family: "Inter", sans-serif;
+  font-weight: 400;
 }
