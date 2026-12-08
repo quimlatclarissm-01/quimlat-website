@@ -123,6 +123,7 @@ nav a:hover {
 /* About Section */
 .about {
   padding: 50px 5%;
+  background: #f8dfe1;
 }
 
 .about > p {
@@ -149,6 +150,11 @@ nav a:hover {
 .features {
   padding: 0;
   margin-bottom: 0;
+}
+
+.menu,
+.reservation {
+  padding: 50px 5%;
 }
 
 .features > h2,
@@ -248,7 +254,7 @@ form {
 
 label {
   display: block;
-  margin-bottom: 12px 0 4px;
+  margin: 12px 0 4px;
   font-weight: 600;
 }
 
