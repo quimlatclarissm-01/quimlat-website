@@ -1,4 +1,4 @@
-# Café Luzia
+# Luiza's Dessert House
 
 ## About the Project
 Luiza's Dessert House is a local cafe and dessert shop known for its homemade pastries, custom cakes and locally sourced coffee. It is a cozy place with free Wi-Fi.
