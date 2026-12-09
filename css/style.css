@@ -87,7 +87,6 @@ nav a:hover {
   text-decoration: underline;  
   color: #d9808e;              
 }
-
 /* Hero Section */
 .hero {
   position: relative;
@@ -412,4 +411,13 @@ footer div:last-child p {
   footer {
     grid-template-columns: 1fr;
   }
+}
+
+html {
+    scroll-padding-top: 190px;
+  }
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 100px;
 }
