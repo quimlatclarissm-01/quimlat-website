@@ -276,14 +276,6 @@ form .btn {
   font-size: 0.95rem;
 }
 
-#form-message.success {
-  color: #d9808e;
-}
-
-#form-message.error {
-  color:#3a3537;
-}
-
 /* Location Section */
 
 .map {
