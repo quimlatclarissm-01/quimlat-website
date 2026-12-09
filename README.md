@@ -23,3 +23,6 @@ Luiza's Dessert House is a local cafe and dessert shop known for its homemade pa
 
 ## How to Run
 Open index.html in your web browser.
+
+## Live Site Link
+https://quimlatclarissm-01.github.io/quimlat-website/
