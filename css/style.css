@@ -414,10 +414,6 @@ footer div:last-child p {
 }
 
 html {
-    scroll-padding-top: 190px;
-  }
-
-html {
   scroll-behavior: smooth;
   scroll-padding-top: 100px;
 }
