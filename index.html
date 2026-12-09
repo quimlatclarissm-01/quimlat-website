@@ -199,7 +199,7 @@
                     <h2>Contact and Event Inquiry</h2>
                     <p>Ask about catering, party bookings or anything else.</p>
 
-                    <form action="https://formspree.io/f/mgakglbl" method="POST">
+                    <form id="contact-form" action="https://formspree.io/f/mgakglbl" method="POST">
                         <label for="c-name">Name</label>
                         <input id="c-name" type="text" name="name" required>
 
@@ -209,6 +209,7 @@
                         <label for="c-message">Message</label>
                         <textarea id="c-message" name="message" rows="4" required></textarea>
                         <button class="btn" type="submit">Send Message</button>
+                        <p id="contact-message" role="status"></p>
                     </form>
                 </div>
             </div>
